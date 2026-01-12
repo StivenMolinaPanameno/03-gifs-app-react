@@ -12,7 +12,7 @@ export const MyCounterApp = () => {
         }
     }
     >
-        <h1>Coounter: {counter}</h1>
+        <h1>Counter: {counter}</h1>
         <div style={{ display: 'flex', gap: '10px' }}>
             <button onClick={handleAdd}>
                 +1
